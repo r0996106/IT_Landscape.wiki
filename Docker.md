@@ -1,22 +1,23 @@
 # Wat is Docker?
-**Docker is een platform voor containerisatie:** het verpakken van een applicatie samen met al haar afhankelijkheden (libraries, configuraties, runtime) in één lichtgewicht, draagbare eenheid: een container.
 
-Denk aan een container als een gestandaardiseerde “box” waarin software altijd hetzelfde werkt, ongeacht waar je hem uitvoert (laptop, server, cloud).
+Docker is een open source platform waarmee je applicaties in containers verpakt. Zo’n container kun je daarna deployen naar eender welke omgeving "on premise servers of in de cloud" en meteen draaien.
 
-# Waarom wordt Docker gebruikt?
+Op één server kun je meerdere Docker-containers runnen, elk met z’n eigen applicatie. Die containers zijn volledig van elkaar geïsoleerd, wat zorgt voor betere security en betrouwbaarheid.
 
-### Docker lost een klassiek probleem op in softwareontwikkeling:
+# Waarom gebruik je Docker?
+Met Docker zorg je ervoor dat applicaties consistent presteren, door containers te gebruiken, optimaliseer je het gebruik van hardware.
 
-> “Het werkt op mijn machine, maar niet op de jouwe.”
+Je kunt containers eenvoudig op meerdere servers of cloudomgevingen presenteren.
 
-### Belangrijkste voordelen:
+Docker images maken het mogelijk om gemakkelijk verschillende versies van je applicatie te beheren.
 
-**1. Consistentie:** Containers draaien overal identiek.
+# Geschidenis van Docker:
 
-**2. Isolatie:** Applicaties draaien gescheiden van elkaar (geen conflicten tussen afhankelijkheden).
+Docker werd voor het eerst ontwikkeld in 2013 door Solomon Hykes binnen een PaaS (Platform-as-a-Service) bedrijf genaamd dotCloud. Eigenlijk heeft dotCloud een grote innovatie gestart door dit systeem, dat het gebruikte voor eigen infrastructuur, open te stellen.
 
-**3. Snelheid & efficiëntie:** Containers starten veel sneller dan virtuele machines en gebruiken minder resources.
-
-**4. Portabiliteit:** Eenvoudig te verplaatsen tussen development, testing en productie.
-
-**5. Schaalbaarheid:** Ideaal voor moderne architecturen zoals microservices.
+# Huidige toepassingen
+* Microservices: applicaties opsplitsen in kleine, onafhankelijke services.
+* CI/CD: automatiseren van builds, tests en deployments.
+* Cloud native apps: applicatie die specifiek gebouwd zijn voor de cloud.
+* Dev/test omgevingen: consistente omgevingen voor development en testing.
+* Schaalbare systemen: containers dynamisch op en afschalen afhankelijk van load.
