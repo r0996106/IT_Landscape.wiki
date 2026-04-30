@@ -21,3 +21,37 @@ Docker werd voor het eerst ontwikkeld in 2013 door Solomon Hykes binnen een PaaS
 * Cloud native apps: applicatie die specifiek gebouwd zijn voor de cloud.
 * Dev/test omgevingen: consistente omgevingen voor development en testing.
 * Schaalbare systemen: containers dynamisch op en afschalen afhankelijk van load.
+
+# Installatie van Docker Desktop:
+
+## Stap 1 - Applicatie downloaden
+Ga naar https://www.docker.com/products/docker-desktop/ en klik op "Download Docker Desktop".
+
+<img width="500" height="300" alt="1" src="https://github.com/user-attachments/assets/2766c684-d5e4-48b9-963e-06634e224a28" />
+
+## Stap 2 - Installatie configureren
+Op configuratiescherm, hier zie je 'als je snelkoppeling op het bureaublad wilt. Laat dit aangevinkt staan en klik op "OK".
+
+<img width="500" height="300" alt="2" src="https://github.com/user-attachments/assets/76c4c3f3-f78b-4031-bd37-ce8613d8e717" />
+
+
+
+## Stap 3 - Applicatie downloaden
+Ga naar https://www.docker.com/products/docker-desktop/ en klik op "Download Docker Desktop".
+
+<img width="500" height="300" alt="1" src="https://github.com/user-attachments/assets/2766c684-d5e4-48b9-963e-06634e224a28" />
+
+## Stap 4 - Applicatie downloaden
+Ga naar https://www.docker.com/products/docker-desktop/ en klik op "Download Docker Desktop".
+
+<img width="500" height="300" alt="1" src="https://github.com/user-attachments/assets/2766c684-d5e4-48b9-963e-06634e224a28" />
+
+## Stap 5 - Applicatie downloaden
+Ga naar https://www.docker.com/products/docker-desktop/ en klik op "Download Docker Desktop".
+
+<img width="500" height="300" alt="1" src="https://github.com/user-attachments/assets/2766c684-d5e4-48b9-963e-06634e224a28" />
+
+## Stap 6 - Applicatie downloaden
+Ga naar https://www.docker.com/products/docker-desktop/ en klik op "Download Docker Desktop".
+
+<img width="500" height="300" alt="1" src="https://github.com/user-attachments/assets/2766c684-d5e4-48b9-963e-06634e224a28" />
