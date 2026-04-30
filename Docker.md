@@ -32,26 +32,23 @@ Ga naar https://www.docker.com/products/docker-desktop/ en klik op "Download Doc
 ## Stap 2 - Installatie configureren
 Op configuratiescherm, hier zie je 'als je snelkoppeling op het bureaublad wilt. Laat dit aangevinkt staan en klik op "OK".
 
+Wanneer de installatie gedaan is, klik je op "Close".
+
 <img width="500" height="300" alt="2" src="https://github.com/user-attachments/assets/76c4c3f3-f78b-4031-bd37-ce8613d8e717" />
+<img width="500" height="300" alt="3" src="https://github.com/user-attachments/assets/09a3f853-5c32-4c0a-89fe-12e2bb1cfcf2" />
 
 
 
-## Stap 3 - Applicatie downloaden
-Ga naar https://www.docker.com/products/docker-desktop/ en klik op "Download Docker Desktop".
+## Stap 3 - Aanmelden
+Na het opstarten vraagt Docker Desktop om aan te melden. Je kunt inloggen met een Google-account, Github of een Docker-account.
 
-<img width="500" height="300" alt="1" src="https://github.com/user-attachments/assets/2766c684-d5e4-48b9-963e-06634e224a28" />
+<img width="500" height="300" alt="4" src="https://github.com/user-attachments/assets/ee3be91a-1c0e-467e-b2db-9180bfba4850" />
+<img width="500" height="300" alt="5" src="https://github.com/user-attachments/assets/632b7800-cefc-4be4-a945-0da1612136da" />
 
-## Stap 4 - Applicatie downloaden
-Ga naar https://www.docker.com/products/docker-desktop/ en klik op "Download Docker Desktop".
 
-<img width="500" height="300" alt="1" src="https://github.com/user-attachments/assets/2766c684-d5e4-48b9-963e-06634e224a28" />
+## Stap 4 - Docker app is klaar
+Je ziet nu het hoofdscherm van Docker Desktop.
 
-## Stap 5 - Applicatie downloaden
-Ga naar https://www.docker.com/products/docker-desktop/ en klik op "Download Docker Desktop".
+<img width="500" height="300" alt="6" src="https://github.com/user-attachments/assets/caef26c4-6a41-4b37-9208-97227de28387" />
 
-<img width="500" height="300" alt="1" src="https://github.com/user-attachments/assets/2766c684-d5e4-48b9-963e-06634e224a28" />
 
-## Stap 6 - Applicatie downloaden
-Ga naar https://www.docker.com/products/docker-desktop/ en klik op "Download Docker Desktop".
-
-<img width="500" height="300" alt="1" src="https://github.com/user-attachments/assets/2766c684-d5e4-48b9-963e-06634e224a28" />
