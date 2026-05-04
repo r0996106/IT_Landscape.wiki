@@ -52,3 +52,33 @@ Je ziet nu het hoofdscherm van Docker Desktop.
 <img width="500" height="300" alt="6" src="https://github.com/user-attachments/assets/caef26c4-6a41-4b37-9208-97227de28387" />
 
 
+# Basiscommando's
+
+Hieronder staan de belangrijikste Docker commando's om containers en images te beheren via terminal.
+1) **docker build -t getting-started:** met dit commando werd het Dockerfile gebruikt om een ​​nieuwe containerimage te bouwen.
+
+
+<img width="600" height="300" alt="image-build" src="https://github.com/user-attachments/assets/a167affa-7782-46d6-ab39-90a0d04b927d" />
+
+
+2) **docker run -dp 3000:3000 getting-started:** dit start de container op specifieke image naam.
+
+
+<img width="600" height="300" alt="docker-run" src="https://github.com/user-attachments/assets/abb0e00a-cd33-4c59-9de2-8dbe7431d3e1" />
+
+
+3) **docker ps:** Toont de actieve containers.
+
+
+<img width="600" height="300" alt="container-tonen" src="https://github.com/user-attachments/assets/c1ca5492-acd6-4be4-a16b-437883057b48" />
+
+
+4) **docker stop fd36cd30faaf:** Gebruik dit commando om de container te stoppen.
+
+
+<img width="600" height="300" alt="container-stoppen" src="https://github.com/user-attachments/assets/cabf58d4-88e5-4ae0-89dc-e4236c5e863a" />
+
+
+5) **docker rm:** zodra de container gestopt is, u kunt de conatiner verwijderen.
+
+<img width="600" height="300" alt="container-verwijderen" src="https://github.com/user-attachments/assets/8fd97d04-5575-47ee-be82-12456a4ac309" />
