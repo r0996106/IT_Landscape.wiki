@@ -13,3 +13,5 @@ Door de functies en ontwerpmogelijkheden te begrijpen, kunt u uw ideale website 
 WordPress maakt gebruik van de programmeertaal PHP. Alle content wordt opgeslagen in een MySQL-database, en standard HTML/CSS aan de front-end.
 
 
+## Opstarten met Docker
+
