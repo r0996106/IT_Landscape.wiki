@@ -192,4 +192,10 @@ Groep: verzamelt blokken in een container
 
 ---
 
+### Het eindresultaat:
 
+---
+
+<img width="758" height="572" alt="11" src="https://github.com/user-attachments/assets/e6d7f314-dc45-4f59-be50-e6bb143586cc" />
+
+---
