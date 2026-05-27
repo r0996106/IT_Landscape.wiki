@@ -48,7 +48,24 @@ MongoDB kan gebruikt worden om content op te slaan zoals:
 
 # 2) Installatie
 
+## Projectmap aanmaken:
+
 ---
+
+<img width="1477" height="535" alt="1" src="https://github.com/user-attachments/assets/fb22090f-1d86-4e61-9758-f5e1e8037dde" />
+
+
+## Een file aanmaken:
+
+<img width="1473" height="563" alt="2" src="https://github.com/user-attachments/assets/4038cf35-69c5-4b82-bac6-1e03e5e11fb8" />
+
+## De configuratie van MongoDB:
+
+<img width="1118" height="577" alt="3" src="https://github.com/user-attachments/assets/47d005b4-e460-491d-a1ca-1b617624876c" />
+
+## MongoDB container opstarten
+
+<img width="1472" height="328" alt="4" src="https://github.com/user-attachments/assets/80496217-3174-4bd4-b986-6f96a38407be" />
 
 
 # 3) Beheer
