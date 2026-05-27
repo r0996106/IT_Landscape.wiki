@@ -187,8 +187,8 @@ Groep: verzamelt blokken in een container
 
 ---
 
-<img width="750" height="400" alt="6" src="https://github.com/user-attachments/assets/a5b27955-11b4-4fa2-ad6b-3e71fd49fdee" />
-<img width="750" height="400" alt="7" src="https://github.com/user-attachments/assets/43f83bb1-611c-431f-8630-3d8e78e3d60b" />
+<img width="650" height="300" alt="6" src="https://github.com/user-attachments/assets/a5b27955-11b4-4fa2-ad6b-3e71fd49fdee" />
+<img width="650" height="300" alt="7" src="https://github.com/user-attachments/assets/43f83bb1-611c-431f-8630-3d8e78e3d60b" />
 
 ---
 
