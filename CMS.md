@@ -192,7 +192,7 @@ Groep: verzamelt blokken in een container
 
 ---
 
-### Het eindresultaat:
+## Het eindresultaat:
 
 ---
 
