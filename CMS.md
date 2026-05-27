@@ -126,3 +126,25 @@ Je opent je browser en gaat naar:
 http://localhost:8090/
 ```
 ---
+
+**g) Als u de website opent, krijgt u een formulier te zien.**
+
+* U vult uw gegevens in om te kunnen inloggen.
+* Nadat u alles hebt ingevuld, klikt u op **WordPress installeren**.
+
+<img width="600" height="700" alt="5" src="https://github.com/user-attachments/assets/f5b00183-4f1b-49aa-842f-493d28878e13" />
+
+---
+
+**h) Daarna wordt u doorgestuurd naar de inlogpagina. Daar vult u uw gegevens in om toegang te krijgen tot de website.**
+
+<img width="400" height="500" alt="6" src="https://github.com/user-attachments/assets/53f09307-d526-445b-b6af-0665e41a6767" />
+
+---
+
+**i) Als u bent ingelogd, krijgt u de website te zien.**
+
+
+<img width="600" height="300" alt="7" src="https://github.com/user-attachments/assets/e8bb49ca-96cb-40f5-b451-5afd332b0c10" />
+
+---
