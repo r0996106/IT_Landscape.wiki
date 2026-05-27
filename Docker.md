@@ -24,11 +24,15 @@ Docker werd voor het eerst ontwikkeld in 2013 door Solomon Hykes binnen een PaaS
 
 # Huidige toepassingen
 
-* **Microservices:** applicaties opsplitsen in kleine, onafhankelijke services.
-* **CI/CD:** automatiseren van builds, tests en deployments.
-* **Cloud native apps:** applicatie die specifiek gebouwd zijn voor de cloud.
-* **Dev/test omgevingen:** consistente omgevingen voor development en testing.
-* **Schaalbare systemen:** containers dynamisch op en afschalen afhankelijk van load.
+Docker wordt vandaag op veel plaatsen gebruikt om applicaties gemakkelijker te beheren en uit te voeren.
+
+* **Microservices:** grote applicaties opsplitsen in kleinere onderdelen.
+* **CI/CD:** automatisch applicaties testen en online zetten.
+* **Cloud omgevingen:** applicaties draaien op cloud servers zoals AWS of Azure.
+* **Development omgevingen:** developers werken allemaal in dezelfde omgeving.
+* **Testing:** snel testomgevingen maken en verwijderen.
+* **Websites en databases:** websites en databanken apart in containers draaien.
+* **Schaalbare systemen:** containers automatisch meer of minder laten draaien afhankelijk van het aantal gebruikers.
 
 ---
 
@@ -116,15 +120,45 @@ CMD ["node", "index.js"]
 
 # Uitleg per regel
 
-| Regel | Uitleg |
-|---|---|
-| `FROM node:18` | Start vanaf een bestaande image — hier Node.js versie 18 |
-| `WORKDIR /app` | Stelt de werkmap in binnen de container |
-| `COPY package*.json ./` | Kopieert package.json naar de container |
-| `RUN npm install` | Installeert de dependencies |
-| `COPY . .` | Kopieert alle projectbestanden naar de container |
-| `EXPOSE 3000` | Geeft aan dat de container luistert op poort 3000 |
-| `CMD ["node", "index.js"]` | Commando dat uitgevoerd wordt wanneer de container start |
+## FROM node:18
+
+Gebruikt een bestaande Node.js image met versie 18.
+
+---
+
+## WORKDIR /app
+
+Maakt een werkmap aan binnen de container.
+
+---
+
+## COPY package*.json ./
+
+Kopieert de package bestanden naar de container.
+
+---
+
+## RUN npm install
+
+Installeert alle benodigde packages.
+
+---
+
+## COPY . .
+
+Kopieert alle bestanden van het project naar de container.
+
+---
+
+## EXPOSE 3000
+
+Geeft aan dat de applicatie poort 3000 gebruikt.
+
+---
+
+## CMD ["node", "index.js"]
+
+Start de applicatie wanneer de container opstart.
 
 ---
 
@@ -180,19 +214,30 @@ services:
 
 ---
 
-# Uitleg per onderdeel
+# Uitleg van deze code:
 
-| Onderdeel | Uitleg |
-|---|---|
-| `version` | Versie van de Compose-syntaxis |
-| `services` | Lijst van alle containers die je wil opstarten |
-| `web` | Naam van de eerste container (je Node.js app) |
-| `build: .` | Bouwt de image op basis van de Dockerfile in de huidige map |
-| `ports` | Koppelt een poort van de container aan je lokale machine |
-| `environment` | Omgevingsvariabelen meegeven aan de container |
-| `depends_on` | Zorgt dat `db` eerst opstart voor `web` |
-| `db` | Naam van de tweede container (MySQL database) |
-| `image: mysql:8` | Gebruikt een bestaande image van Docker Hub |
+Deze code start twee containers:
+
+* een web container met een Node.js app
+* een database container met MySQL
+
+---
+
+## Web container
+
+* Bouwt de applicatie uit het Dockerfile
+* Draait op poort 3000
+* Staat in development mode
+* Start pas nadat de database klaar is
+
+---
+
+## Database container
+
+* Gebruikt MySQL 8 image
+* Maakt automatisch een database aan
+* Gebruikt een wachtwoord voor de database
+* Draait op poort 3306
 
 ---
 
