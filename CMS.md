@@ -162,7 +162,7 @@ Op de pagina Pagina’s ziet u bovenaan een knop "Pagina toevoegen". U klikt ero
 
 ---
 
-### 4) CV-pagina aanmaken:
+## 4) CV-pagina aanmaken:
 
 * Nadat je op Pagina toevoegen hebt geklikt, zie je een lege pagina.
 
@@ -192,7 +192,7 @@ Groep: verzamelt blokken in een container
 
 ---
 
-## Het eindresultaat:
+## 5) Het eindresultaat:
 
 ---
 
