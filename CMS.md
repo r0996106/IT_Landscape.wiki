@@ -13,25 +13,40 @@ Door de functies en ontwerpmogelijkheden te begrijpen, kunt u uw ideale website 
 WordPress maakt gebruik van de programmeertaal PHP. Alle content wordt opgeslagen in een MySQL-database, en standard HTML/CSS aan de front-end.
 
 
-## Opstarten instructies
+## 3) Opstarten instructies
 
 ### Projectmap aanmaken
 
-a) Bij het projectmap aanmaken, je kiest eerst een folder waar je de project wilt aanmaken, daarna open je een terminal in die folder om de project aanmaken.
+**a) Bij het projectmap aanmaken, je kiest eerst een folder waar je de project wilt aanmaken, daarna open je een terminal in die folder om de project aanmaken.**
+
+---
 
 <img width="600" height="450" alt="12" src="https://github.com/user-attachments/assets/afd5844a-3778-438d-a4f9-4bf665167e8e" />
 
-b) Hier voert u deze command erin, om de project aanmaken.
+---
+
+**b) Hier voert u deze command erin, om de project aanmaken.**
 
 Command: 
 
-**mkdir wordpress-docker**
+```
+**mkdir cms-project**
+```
+* mkdir = “make directory” (map aanmaken)
+* wordpress-docker = de naam van de nieuwe map
+---
+
 
 <img width="900" height="350" alt="1" src="https://github.com/user-attachments/assets/7b5a6451-5a4c-4d95-9f69-e940ff328d37" />
 
-c) De command:
+---
 
+**c) De command:**
+
+```
 **New-Item docker-composer.yml** 
+```
+---
 
 Maakt een nieuw bestand aan met de naam docker-composer.yml in de huidige folder.
 
@@ -39,12 +54,75 @@ In PowerShell wordt New-Item gebruikt om nieuwe bestanden of folders aanmaken.
 
 <img width="900" height="350" alt="2" src="https://github.com/user-attachments/assets/16b5a389-d470-425a-92a4-0f3bd28c746e" />
 
+---
 
-d) U voert deze code in dat gemaakt file:
+**d) Je voert deze code in het aangemaakte bestand in:**
 
 * Deze docker-compose.yml bestand maakt automatisch een WordPress website met een MySQL database aan in Docker containers.
 * De database service slaat alle WordPress gegevens op, en de WordPress service draait de website op poort 8090.
 * De containers starten automatisch opnieuw op en de database gegevens blijven opgeslagen via een Docker volume.
 
 
+```
+version: '3.8'
 
+services:
+  db:
+    image: mysql:8.0
+    container_name: wordpress_db
+    restart: always
+    environment:
+      MYSQL_DATABASE: wordpress
+      MYSQL_USER: wordpress
+      MYSQL_PASSWORD: wordpress
+      MYSQL_ROOT_PASSWORD: rootpassword
+    volumes:
+      - db_data:/var/lib/mysql
+
+  wordpress:
+    image: wordpress:latest
+    container_name: wordpress_app
+    restart: always
+    ports:
+      - "8090:80"
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: wordpress
+      WORDPRESS_DB_NAME: wordpress
+    depends_on:
+      - db
+
+volumes:
+  db_data:
+```
+
+---
+
+
+**e) Om deze containers starten gebruik je:**
+
+```
+docker compose up -d
+```
+<img width="600" height="300" alt="4" src="https://github.com/user-attachments/assets/1812a062-79d6-4ab4-a6e2-17f6f04106f6" />
+
+
+---
+
+Om te stoppen:
+
+```
+docker compose down
+```
+---
+
+
+**f) Website openen:**
+
+Je opent je browser en gaat naar:
+
+```
+http://localhost:8090/
+```
+---
