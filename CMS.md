@@ -148,3 +148,38 @@ http://localhost:8090/
 <img width="600" height="300" alt="7" src="https://github.com/user-attachments/assets/e8bb49ca-96cb-40f5-b451-5afd332b0c10" />
 
 ---
+
+
+**j) Links van de website ziet u een menu. Daar klikt u op Pagina’s.**
+
+Op de pagina Pagina’s ziet u bovenaan een knop "Pagina toevoegen". U klikt erop en u wordt naar een lege pagina gestuurd.
+
+---
+
+<img width="950" height="350" alt="9" src="https://github.com/user-attachments/assets/8ab37124-3711-4584-8272-64b8562809f8" />
+
+<img width="950" height="350" alt="10" src="https://github.com/user-attachments/assets/8e86d639-650f-4082-8ce4-e82375f273d4" />
+
+---
+
+### 4) CV-pagina aanmaken:
+
+* Nadat je op Pagina toevoegen hebt geklikt, zie je een lege pagina.
+
+* Links boven zie je een blauw plusje.
+
+
+
+---
+
+* Je klikt op dat blauwe plusje, je ziet links een lijst blokken, en dan bij de zoekbalk zoek je op Groep.
+```
+Groep: verzamelt blokken in een container
+```
+* Je maakt een Groep met 1 groote gedeelte, daar voeg je 2 kolommen: één derde en twee derde verdeling.
+
+---
+
+<img width="800" height="400" alt="5" src="https://github.com/user-attachments/assets/bfc65abe-0d29-4b2e-98e5-5d6ca55350fd" />
+
+
