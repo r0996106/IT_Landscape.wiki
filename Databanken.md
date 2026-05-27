@@ -5,11 +5,11 @@
 ---
 
 
-## Voordelen van een NoSQL database
+## Voordelen van een NoSQL database:
 
 ---
 
-## Praktische toepassingen van MongoDB
+## Praktische toepassingen van MongoDB:
 
 ---
 
