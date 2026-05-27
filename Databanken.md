@@ -1,4 +1,4 @@
-# Inleiding tot MongoDB
+# 1) Inleiding tot MongoDB
 
 ## MongoDB:
 
@@ -9,13 +9,17 @@
 
 ---
 
-
-# Installatie
+## Praktische toepassingen van MongoDB
 
 ---
 
 
-# Beheer
+# 2) Installatie
+
+---
+
+
+# 3) Beheer
 
 ---
 
