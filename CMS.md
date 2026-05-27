@@ -168,8 +168,6 @@ Op de pagina Pagina’s ziet u bovenaan een knop "Pagina toevoegen". U klikt ero
 
 * Links boven zie je een blauw plusje.
 
-
-
 ---
 
 * Je klikt op dat blauwe plusje, je ziet links een lijst blokken, en dan bij de zoekbalk zoek je op Groep.
@@ -180,6 +178,18 @@ Groep: verzamelt blokken in een container
 
 ---
 
-<img width="800" height="400" alt="5" src="https://github.com/user-attachments/assets/bfc65abe-0d29-4b2e-98e5-5d6ca55350fd" />
+
+<img width="1000" height="500" alt="a" src="https://github.com/user-attachments/assets/8e005e27-acfa-43e5-bcbe-7dadcdd4f559" />
+
+---
+
+**Mijn twee kolommen zien er zo uit. Links bij Lijstweergave zie je welke blokken ik allemaal heb gebruikt.**
+
+---
+
+<img width="750" height="400" alt="6" src="https://github.com/user-attachments/assets/a5b27955-11b4-4fa2-ad6b-3e71fd49fdee" />
+<img width="750" height="400" alt="7" src="https://github.com/user-attachments/assets/43f83bb1-611c-431f-8630-3d8e78e3d60b" />
+
+---
 
 
