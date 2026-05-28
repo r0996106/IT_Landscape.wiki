@@ -235,5 +235,71 @@ Op localhost zie je in de database dat er een student is toegevoegd.
 
 # 3) Beheer
 
+## Uitleg basisbeheer:
+
+**Bij het beheren van MongoDB database, zijn er belangrijke taken zoals back-ups maken, gegevens herstellen, monitoring, schaalbaarheid en persistente opslag.**
+
 ---
 
+### Back-up maken: 
+
+is belangrijk voor het gegevensverlies te voorkomen bij crashes of fouten.
+
+```
+docker exec mongodb mongodump --out /data/backup
+```
+<img width="1463" height="137" alt="15" src="https://github.com/user-attachments/assets/1bac28c9-d582-49d8-800c-09220deddf3f" />
+
+
+### Monitoring en controle
+
+Een beheerder moet controleren of MongoDB correct werkt.
+
+Containers bekijken:
+
+```
+docker ps
+```
+
+Logs bekijken:
+
+```
+docker logs mongodb
+```
+**Hiermee kun je foutmeldingen of statusinformatie bekijken.**
+
+
+
+Verbinding testen:
+
+```
+docker exec -it mongodb mongosh
+```
+
+**Opent de MongoDB-shell binnen de container.**
+
+Daarna kun je bijvoorbeeld uitvoeren:
+
+```
+show dbs
+```
+
+**Om alle databases te tonen.**
+
+
+### Schaalbaarheid van MongoDB:
+
+De voordeel van MongoDB is de eenvoudige schaalbaarheid.
+
+MongoDB heeft:
+
+**1) Vertical scaling:**
+* Meer RAM of CPU toevoegen aan de server
+
+**2) Horizontal scaling:**
+* Data verdelen over meerdere servers via sharding
+
+MongoDB kan grote hoeveelheden data verwerken doordat gegevens verspreid worden opgeslagen.
+
+
+## Gebruik van docker volumes voor persistente opslag
