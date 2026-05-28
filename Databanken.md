@@ -179,7 +179,58 @@ Je geeft u gebruiksnaam en wachtwoord erin:
 * Gebruiksnaam: admin
 * Wachtwoord: admin123
 
-<img width="1913" height="732" alt="9" src="https://github.com/user-attachments/assets/4019b828-57b7-4a15-818a-254ea2a9be35" />
+<img width="700" height="350" alt="9" src="https://github.com/user-attachments/assets/4019b828-57b7-4a15-818a-254ea2a9be35" />
+
+### Je zou nu minstens moeten zien:
+
+* Mongo Express UI
+* databases lijst
+
+---
+
+<img width="800" height="400" alt="10" src="https://github.com/user-attachments/assets/515e161a-5dce-4c5f-96ac-d78572dd6226" />
+
+
+Nieuwe database aanmaken:
+
+```
+docker exec -it mongodb mongosh
+```
+
+Deze code opent de MongoDB shell binnen je Docker container.
+
+<img width="800" height="300" alt="11" src="https://github.com/user-attachments/assets/09faef65-236b-4dca-88a7-1b48f1210b1c" />
+
+
+Dan:
+
+```
+use school
+```
+**Dit kiest of maakt een database**
+
+```
+db.students.insertOne({ name: "Ali", age: 20 })
+```
+**Dit voegt één document toe aan de collection**
+
+
+<img width="697" height="241" alt="12" src="https://github.com/user-attachments/assets/f3e74277-fbcf-4f81-b3f0-eec7cf9c39a8" />
+
+```
+db.students.find()
+```
+**Dit toont alle documenten in collection**
+
+<img width="862" height="46" alt="13" src="https://github.com/user-attachments/assets/c6ed6819-3295-493d-a911-8ac3fd94b78e" />
+
+---
+
+## 3) Resultaat
+
+Op localhost zie je in de database dat er een student is toegevoegd.
+
+<img width="1462" height="621" alt="14" src="https://github.com/user-attachments/assets/c4eb67fa-cc74-4e7f-aa0a-6db42b07a7fe" />
 
 
 # 3) Beheer
