@@ -116,7 +116,7 @@ docker logs mongodb
 
 <img width="1465" height="743" alt="6" src="https://github.com/user-attachments/assets/435af3c0-1bd4-4b0e-9fb4-d5babb45ee54" />
 
-## 3) Container starten, stoppen en herstarten
+## 3) Container starten en stoppen
 
 Starten:
 ```
@@ -138,20 +138,48 @@ mongo-express:
     image: mongo-express
     container_name: mongo-express
     restart: always
-
     ports:
       - "8081:8081"
-
     environment:
       ME_CONFIG_MONGODB_SERVER: mongo
-      ME_CONFIG_MONGODB_ADMINUSERNAME: admin
-      ME_CONFIG_MONGODB_ADMINPASSWORD: admin123
+      ME_CONFIG_BASICAUTH_USERNAME: admin
+      ME_CONFIG_BASICAUTH_PASSWORD: admin123 
 ```
 
 **Jou hele code ziet er zo uit:**
 
+<img width="1046" height="686" alt="7" src="https://github.com/user-attachments/assets/e24f9807-4a96-4b81-861a-5cdf9b72b443" />
 
-<img width="800" height="500" alt="7" src="https://github.com/user-attachments/assets/5c7f3eb0-2159-408b-8f47-7684baea57dc" />
+
+## 2) Container terug opstarten:
+
+---
+
+```
+docker compose up -d
+```
+
+**Nu starten 2 containers tegelijk:**
+
+* MongoDB
+* Mongo Express
+
+<img width="1458" height="208" alt="8" src="https://github.com/user-attachments/assets/e61d623a-270e-458c-8dfb-33ff72350b51" />
+
+
+Ga naar: 
+
+```
+http://localhost:8081
+```
+
+Ziet u login pagina:
+
+Je geeft u gebruiksnaam en wachtwoord erin:
+* Gebruiksnaam: admin
+* Wachtwoord: admin123
+
+<img width="1913" height="732" alt="9" src="https://github.com/user-attachments/assets/4019b828-57b7-4a15-818a-254ea2a9be35" />
 
 
 # 3) Beheer
