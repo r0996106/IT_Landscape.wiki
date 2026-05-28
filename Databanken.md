@@ -48,21 +48,23 @@ MongoDB kan gebruikt worden om content op te slaan zoals:
 
 # 2) Installatie
 
-## Projectmap aanmaken:
+## **Instructies voor het starten van een MongoDB container met docker**
+
+## 1) Projectmap aanmaken:
 ```
 mkdir mongodb-docker
 ```
 
 <img width="1477" height="535" alt="1" src="https://github.com/user-attachments/assets/fb22090f-1d86-4e61-9758-f5e1e8037dde" />
 
-## Een file aanmaken:
+## 2) Een file aanmaken:
 ```
 New-Item docker-compose.yml
 ```
 
 <img width="1473" height="563" alt="2" src="https://github.com/user-attachments/assets/4038cf35-69c5-4b82-bac6-1e03e5e11fb8" />
 
-## De configuratie van MongoDB:
+## 3) De configuratie van MongoDB:
 ```
 version: '3.8'
 
@@ -82,12 +84,74 @@ volumes:
 
 <img width="1118" height="577" alt="3" src="https://github.com/user-attachments/assets/47d005b4-e460-491d-a1ca-1b617624876c" />
 
-## MongoDB container opstarten:
+## 4) MongoDB container opstarten:
 ```
 docker compose up -d
 ```
+**Als alle stappen zijn uitgevoerd, betekent dat jouw MongoDB container nu is opgestart.**
 
 <img width="1472" height="328" alt="4" src="https://github.com/user-attachments/assets/80496217-3174-4bd4-b986-6f96a38407be" />
+
+
+# Docker commando's voor het beheren van een MongoDB container:
+
+## 1) Lijst van containers bekijken:
+
+```
+Docker ps
+```
+
+<img width="1476" height="491" alt="5" src="https://github.com/user-attachments/assets/1a4c01e8-f541-4cd9-9f57-1ba033a4a493" />
+
+
+## 2) Logs bekijken: is belangrijk om te controleren of alles werkt zoals:
+
+* Zijn er errors.
+* Start de container correct.
+* Is MongoDB bereikbaar.
+
+```
+docker logs mongodb
+```
+
+<img width="1465" height="743" alt="6" src="https://github.com/user-attachments/assets/435af3c0-1bd4-4b0e-9fb4-d5babb45ee54" />
+
+## 3) Container starten, stoppen en herstarten
+
+Starten:
+```
+docker compose up -d
+```
+betekenis: **-d** is start alles en laat mijn terminal met rust
+
+Stoppen:
+```
+docker compose down
+```
+
+# Mongo Express toevoegen aan Docker Compose
+
+## 1) Je opent docker-compose.yml, en je voegt extra code toe naast MongoDB:
+
+```
+mongo-express:
+    image: mongo-express
+    container_name: mongo-express
+    restart: always
+
+    ports:
+      - "8081:8081"
+
+    environment:
+      ME_CONFIG_MONGODB_SERVER: mongo
+      ME_CONFIG_MONGODB_ADMINUSERNAME: admin
+      ME_CONFIG_MONGODB_ADMINPASSWORD: admin123
+```
+
+**Jou hele code ziet er zo uit:**
+
+
+<img width="800" height="500" alt="7" src="https://github.com/user-attachments/assets/5c7f3eb0-2159-408b-8f47-7684baea57dc" />
 
 
 # 3) Beheer
