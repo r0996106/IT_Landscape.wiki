@@ -291,7 +291,7 @@ show dbs
 
 De voordeel van MongoDB is de eenvoudige schaalbaarheid.
 
-MongoDB heeft:
+**MongoDB heeft:**
 
 **1) Vertical scaling:**
 * Meer RAM of CPU toevoegen aan de server
@@ -302,4 +302,51 @@ MongoDB heeft:
 MongoDB kan grote hoeveelheden data verwerken doordat gegevens verspreid worden opgeslagen.
 
 
-## Gebruik van docker volumes voor persistente opslag
+## Gebruik van docker volumes voor persistente opslag:
+
+Containers zijn standaard tijdelijk. Zonder volumes verdwijnen de gegevens wanneer een container verwijderd wordt.
+
+### MongoDB-container starten met volume:
+
+```
+volumes:
+  - mongo_data:/data/db
+```
+
+Je voegt dit toe aan u docker-compose.yml bestand.
+
+```
+version: '3.8'
+
+services:
+  mongo:
+    image: mongo:latest
+    container_name: mongodb
+    restart: always
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+  mongo-express:
+    image: mongo-express
+    container_name: mongo-express
+    restart: always
+    ports:
+      - "8081:8081"
+    environment:
+      ME_CONFIG_MONGODB_SERVER: mongo
+      ME_CONFIG_BASICAUTH_USERNAME: admin
+      ME_CONFIG_BASICAUTH_PASSWORD: admin123  
+
+volumes:
+  mongo_data:
+```
+
+Controle van het volume kan gebeuren met:
+```
+docker volume ls
+```
+
+<img width="1228" height="321" alt="16" src="https://github.com/user-attachments/assets/f05bb790-14ea-43e9-826c-3ce4284c4b7b" />
+
