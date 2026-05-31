@@ -13,3 +13,9 @@ Developers integreren hun codeaanpassingen regelmatig in een repository zoals Gi
 CD(Continuous Delivery) begint waar CI(Continuous Integration) eindigt, CD levering vereenvoudigt het proces van het verplaatsen van nieuwe codewijzigingen naar verschillende omgevingen, dus de doel is om het verminderen van risico's en het snel en veilig uitbrengen van nieuwe versies.
 
 ---
+
+
+
+
+
+# Geen tijd meer om verder te maken.
